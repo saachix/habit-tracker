@@ -1,0 +1,89 @@
+body {
+    background-color: rgb(222, 234, 250);
+    font-family: "street-postah", sans-serif;
+
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#title{
+    margin: top 100px;
+    line-height: 100px;
+}
+
+#calendarContainer{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    gap: 15px;
+}
+
+#calendarDiv{
+    background-color: aliceblue;
+    border-radius: 10px 10px 20px 20px;
+    margin:auto;
+    align-content: center;
+    text-align: center;
+    width: 85%;
+}
+
+#calendarHeading{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px 10px 0px 0px;
+    border: 2px solid black;
+    padding:0px 20px;
+    font-size: 20px;
+    background-color: rgb(243, 234, 223);
+    line-height: 0px;
+}
+
+#calendarContent{
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.days{
+    display: flex;
+}
+.weekdays{
+    display:flex;
+}
+
+.weekday{
+    width: 30px;
+    margin: 3px;
+    padding: 10px;
+    font-size:15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: rgb(203, 184, 160);
+
+}
+
+.day{
+    width: 30px;
+    margin: 3px;
+    padding: 10px;
+    font-size:15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: rgb(243, 234, 223);
+    text-align: center;
+}
+
+#reset{
+    font-family: "street-postah", sans-serif;
+    background-color: bisque;
+    padding: 7px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 2px solid black;
+}
